@@ -58,7 +58,7 @@ function hero() {
     {v: Math.round(m[0]), p: poor[0], n: st.length});
   $('#outlook').innerHTML = [0, 1, 2].map(i => { const c = cls(m[i], pol); return `<div class="day"><div class="d">${[T('d_today', 'Today'), T('d_tom', 'Tomorrow'), T('d_after', 'Day after')][i]} · ${esc(fDate(L[i]))}</div>
     <div class="v">${m[i] == null ? '–' : Math.round(m[i])} <span class="small mute">µg/m³</span></div><img class="mini" src="data/maps/mini/city_${key()}_${i + 1}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(pol)} ${esc(CLASSES[c] || '')}: Pune region, ${esc(fDate(L[i]))}" onerror="this.style.display='none'">
-    <div class="small"><b>${CLASSES[c] || '–'}</b> · ${poor[i]} ${T('poor_n', 'Poor+')}</div></div>`; }).join('');
+    <span class="badge" style="background:${col(c)};color:${txt(c)}">${CLASSES[c] || '–'}</span>${poor[i] ? `<div class="small mute" style="margin-top:4px">${T('poor_line', '{p} of {n} stations Poor or worse', {p: poor[i], n: st.length})}</div>` : ''}</div>`; }).join('');
   $('#health').innerHTML = `<b>${T('health_lbl', 'Health advice for today (CPCB)')}:</b> ${esc(HEALTH[k] || '')}`;
   $('#mapCaption').textContent = T('map_cap', 'Forecast for today, {date}.', {date: fDate(L[0])});
 }

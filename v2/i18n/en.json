@@ -34,7 +34,6 @@
  "d_today": "Today",
  "d_tom": "Tomorrow",
  "d_after": "Day after",
- "poor_n": "Poor+",
  "health_lbl": "Health advice for today (CPCB)",
  "map_cap": "Forecast for today, {date}.",
  "pop_fc": "Today’s forecast",
@@ -81,5 +80,6 @@
  "pmr_opt": "Pune region (mean of all stations)",
  "_note": "English text of the site. Copy to mr.json or hi.json and translate the values; keep the keys and the {placeholders}.",
  "map_alt": "{pol} forecast for today at {n} CPCB stations, coloured by CPCB class",
- "map_na": "Map image not available yet."
+ "map_na": "Map image not available yet.",
+ "poor_line": "{p} of {n} stations Poor or worse"
 }
