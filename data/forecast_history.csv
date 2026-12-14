@@ -1133,3 +1133,45 @@ issue_date,lead_day,target_date,station,forecast_pm25,persistence,method
 2026-12-13,3,2026-12-15,Katraj Dairy,67.4,63.1,F3s
 2026-12-13,3,2026-12-15,Hadapsar,93.6,98.6,F3s
 2026-12-13,3,2026-12-15,Mhada Colony,93.7,87.4,F3s
+2026-12-14,1,2026-12-14,Bhumkar Nagar,88.6,89.7,F3s
+2026-12-14,1,2026-12-14,Thergaon,65.2,63.3,F3s
+2026-12-14,1,2026-12-14,Transport Nagar-Nigdi,67.7,70.4,F3s
+2026-12-14,1,2026-12-14,Park Street Wakad,49.8,nan,F3s (D-1 filled from D-2)
+2026-12-14,1,2026-12-14,Panchawati Pashan,53.0,54.7,F3s
+2026-12-14,1,2026-12-14,Savta Mali Nagar,62.9,61.3,F3s
+2026-12-14,1,2026-12-14,Savitribai Phule Pune University,54.2,55.9,F3s
+2026-12-14,1,2026-12-14,Gavalinagar,72.8,74.8,F3s
+2026-12-14,1,2026-12-14,Dhankawadi,70.7,71.8,F3s
+2026-12-14,1,2026-12-14,Revenue Colony-Shivajinagar,70.5,71.3,F3s
+2026-12-14,1,2026-12-14,Bhosari,80.6,84.4,F3s
+2026-12-14,1,2026-12-14,Katraj Dairy,56.4,55.9,F3s
+2026-12-14,1,2026-12-14,Hadapsar,91.2,98.9,F3s
+2026-12-14,1,2026-12-14,Mhada Colony,76.4,79.2,F3s
+2026-12-14,2,2026-12-15,Bhumkar Nagar,102.1,89.7,F3s
+2026-12-14,2,2026-12-15,Thergaon,77.7,63.3,F3s
+2026-12-14,2,2026-12-15,Transport Nagar-Nigdi,79.0,70.4,F3s
+2026-12-14,2,2026-12-15,Park Street Wakad,60.6,nan,F3s (D-1 filled from D-2)
+2026-12-14,2,2026-12-15,Panchawati Pashan,61.1,54.7,F3s
+2026-12-14,2,2026-12-15,Savta Mali Nagar,75.9,61.3,F3s
+2026-12-14,2,2026-12-15,Savitribai Phule Pune University,62.2,55.9,F3s
+2026-12-14,2,2026-12-15,Gavalinagar,83.0,74.8,F3s
+2026-12-14,2,2026-12-15,Dhankawadi,79.9,71.8,F3s
+2026-12-14,2,2026-12-15,Revenue Colony-Shivajinagar,83.5,71.3,F3s
+2026-12-14,2,2026-12-15,Bhosari,90.1,84.4,F3s
+2026-12-14,2,2026-12-15,Katraj Dairy,63.3,55.9,F3s
+2026-12-14,2,2026-12-15,Hadapsar,103.1,98.9,F3s
+2026-12-14,2,2026-12-15,Mhada Colony,90.6,79.2,F3s
+2026-12-14,3,2026-12-16,Bhumkar Nagar,90.9,89.7,F3s
+2026-12-14,3,2026-12-16,Thergaon,71.3,63.3,F3s
+2026-12-14,3,2026-12-16,Transport Nagar-Nigdi,73.4,70.4,F3s
+2026-12-14,3,2026-12-16,Park Street Wakad,56.5,nan,F3s (D-1 filled from D-2)
+2026-12-14,3,2026-12-16,Panchawati Pashan,54.3,54.7,F3s
+2026-12-14,3,2026-12-16,Savta Mali Nagar,71.9,61.3,F3s
+2026-12-14,3,2026-12-16,Savitribai Phule Pune University,56.5,55.9,F3s
+2026-12-14,3,2026-12-16,Gavalinagar,78.3,74.8,F3s
+2026-12-14,3,2026-12-16,Dhankawadi,54.9,71.8,F3s
+2026-12-14,3,2026-12-16,Revenue Colony-Shivajinagar,69.0,71.3,F3s
+2026-12-14,3,2026-12-16,Bhosari,82.8,84.4,F3s
+2026-12-14,3,2026-12-16,Katraj Dairy,44.2,55.9,F3s
+2026-12-14,3,2026-12-16,Hadapsar,80.0,98.9,F3s
+2026-12-14,3,2026-12-16,Mhada Colony,79.7,79.2,F3s
