@@ -22,7 +22,6 @@
  "data_h": "Where does our data come from?",
  "footer": "Research product of the CII CABL project at the Indian Institute of Tropical Meteorology (IITM), Pune. Not an official CPCB air-quality forecast. Live values are provisional.",
  "today_lbl": "{pol} today in Pune · {date}",
- "today_val": "City average forecast {v} µg/m³ · {p} of {n} stations Poor or worse",
  "worse": "worse than",
  "better": "better than",
  "similar": "about the same as",
@@ -81,5 +80,8 @@
  "_note": "English text of the site. Copy to mr.json or hi.json and translate the values; keep the keys and the {placeholders}.",
  "map_alt": "{pol} forecast for today at {n} CPCB stations, coloured by CPCB class",
  "map_na": "Map image not available yet.",
- "poor_line": "{p} of {n} stations Poor or worse"
+ "today_val2": "City average forecast {v} µg/m³",
+ "station": "station",
+ "stations": "stations",
+ "at": "at"
 }

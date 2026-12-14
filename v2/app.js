@@ -50,15 +50,18 @@ function hero() {
   const F = FC(), st = F.stations, L = F.lead_dates;
   const m = [0, 1, 2].map(i => mean(st.map(s => s.forecast[i])));
   const poor = [0, 1, 2].map(i => st.filter(s => cls(s.forecast[i], pol) >= 3).length);
+  /* stations in Poor, Very poor, Severe for each day, named class by class */
+  const bad = [0, 1, 2].map(i => [3, 4, 5].map(k => [k, st.filter(s => cls(s.forecast[i], pol) === k).length]).filter(([, n]) => n));
+  const nSt = n => `${n} ${n > 1 ? T('stations', 'stations') : T('station', 'station')}`;
+  const badText = i => bad[i].map(([k, n]) => `${CLASSES[k]} ${T('at', 'at')} ${nSt(n)}`).join(', ');
   const k = cls(m[0], pol);
   $('#todayBox').style.background = col(k); $('#todayBox').style.color = txt(k);
   $('#todayLbl').textContent = T('today_lbl', '{pol} today in Pune · {date}', {pol, date: fDate(L[0])});
   $('#todayCls').textContent = CLASSES[k] || '–';
-  $('#todayVal').textContent = T('today_val', 'City average forecast {v} µg/m³ · {p} of {n} stations Poor or worse',
-    {v: Math.round(m[0]), p: poor[0], n: st.length});
+  $('#todayVal').textContent = T('today_val2', 'City average forecast {v} µg/m³', {v: Math.round(m[0])}) + (bad[0].length ? ' · ' + badText(0) : '');
   $('#outlook').innerHTML = [0, 1, 2].map(i => { const c = cls(m[i], pol); return `<div class="day"><div class="d">${[T('d_today', 'Today'), T('d_tom', 'Tomorrow'), T('d_after', 'Day after')][i]} · ${esc(fDate(L[i]))}</div>
     <div class="v">${m[i] == null ? '–' : Math.round(m[i])} <span class="small mute">µg/m³</span></div><img class="mini" src="data/maps/mini/city_${key()}_${i + 1}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(pol)} ${esc(CLASSES[c] || '')}: Pune region, ${esc(fDate(L[i]))}" onerror="this.style.display='none'">
-    <span class="badge" style="background:${col(c)};color:${txt(c)}">${CLASSES[c] || '–'}</span>${poor[i] ? `<div class="small mute" style="margin-top:4px">${T('poor_line', '{p} of {n} stations Poor or worse', {p: poor[i], n: st.length})}</div>` : ''}</div>`; }).join('');
+    <span class="badge" style="background:${col(c)};color:${txt(c)}">${CLASSES[c] || '–'}</span>${bad[i].map(([k, n]) => `<div class="small" style="margin-top:4px"><span class="badge" style="background:${col(k)};color:${txt(k)}">${CLASSES[k]}</span> ${T('at', 'at')} ${nSt(n)}</div>`).join('')}</div>`; }).join('');
   $('#health').innerHTML = `<b>${T('health_lbl', 'Health advice for today (CPCB)')}:</b> ${esc(HEALTH[k] || '')}`;
   $('#mapCaption').textContent = T('map_cap', 'Forecast for today, {date}.', {date: fDate(L[0])});
 }
