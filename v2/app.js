@@ -30,8 +30,8 @@ const FC = () => pol === 'PM2.5' ? D.fc25 : D.fc10;
 const RT = () => pol === 'PM2.5' ? D.rt25 : D.rt10;
 
 async function load() {
-  const get = (f, opt) => fetch('data/' + f).then(r => r.ok ? r.json() : Promise.reject(f)).catch(e => opt ? null : Promise.reject(e));
-  try { STR = await fetch('i18n/en.json').then(r => r.ok ? r.json() : {}); } catch (e) { STR = {}; }
+  const get = (f, opt) => fetch('data/' + f, {cache: 'no-cache'}).then(r => r.ok ? r.json() : Promise.reject(f)).catch(e => opt ? null : Promise.reject(e));
+  try { STR = await fetch('i18n/en.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}); } catch (e) { STR = {}; }
   document.querySelectorAll('[data-t]').forEach(el => { if (STR[el.dataset.t]) el.innerHTML = STR[el.dataset.t]; });
   [D.fc25, D.fc10, D.rt25, D.rt10, D.ts, D.perf, D.bnd] = await Promise.all([
     get('forecast.json'), get('forecast_pm10.json', 1), get('realtime.json', 1), get('realtime_pm10.json', 1),
