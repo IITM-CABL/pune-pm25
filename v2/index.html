@@ -71,6 +71,7 @@ header{border-bottom:1px solid var(--line);background:var(--card)}
 .day{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card)}
 .day .d{font-size:13px;color:var(--mute)}.day .v{font-family:"Space Grotesk",sans-serif;font-size:26px;font-weight:600}
 .day .bar{height:6px;border-radius:3px;margin:6px 0}
+.mini{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin:6px 0;background:#f4f4f1}
 .mapbox{display:flex;flex-direction:column;gap:8px}
 #map{border-radius:16px;border:1px solid var(--line);background:#fff;overflow:hidden}
 .legend{display:flex;flex-wrap:wrap;gap:6px}
@@ -79,7 +80,6 @@ header{border-bottom:1px solid var(--line);background:var(--card)}
 <section class="band"><div class="wrap hero">
   <div class="verdict">
     <div class="today" id="todayBox"><div class="lbl" id="todayLbl">Today in Pune</div><div class="cls" id="todayCls">Loading…</div><div class="val" id="todayVal"></div></div>
-    <p class="summary" id="summary"></p>
     <div><h3 style="margin-bottom:8px" data-t="next3">The next 3 days</h3><div class="outlook" id="outlook"></div></div>
     <p class="small mute" id="health"></p>
   </div>
@@ -93,7 +93,7 @@ header{border-bottom:1px solid var(--line);background:var(--card)}
 .st{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px}
 .now{font-family:"Space Grotesk",sans-serif;font-size:48px;font-weight:700;line-height:1}
 .fc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
-.fc3 div{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
+.fc3>div{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
 .fc3 b{font-family:"Space Grotesk",sans-serif;font-size:24px;display:block}
 #stChart{height:300px}
 .key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute)}

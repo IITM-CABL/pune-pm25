@@ -56,13 +56,8 @@ function hero() {
   $('#todayCls').textContent = CLASSES[k] || '–';
   $('#todayVal').textContent = T('today_val', 'City average forecast {v} µg/m³ · {p} of {n} stations Poor or worse',
     {v: Math.round(m[0]), p: poor[0], n: st.length});
-  const trend = (a, b, ref) => a == null || b == null ? '' : (b > a * 1.1 ? T('worse', 'worse than') : b < a * 0.9 ? T('better', 'better than') : T('similar', 'about the same as')) + ' ' + ref;
-  let s = T('sum1', 'Today {pol} is expected to be {cls} on average across Pune’s {n} monitoring stations', {pol, cls: (CLASSES[k] || '').toLowerCase(), n: st.length});
-  s += poor[0] ? T('sum2', ', with {p} station{s} at Poor or worse.', {p: poor[0], s: poor[0] > 1 ? 's' : ''}) : '.';
-  s += ' ' + T('sum3', 'Tomorrow air quality is expected to be {t}, and the day after {t2}.', {t: trend(m[0], m[1], T('ref_today', 'today')), t2: trend(m[1], m[2], T('ref_tom', 'tomorrow'))});
-  $('#summary').textContent = s;
   $('#outlook').innerHTML = [0, 1, 2].map(i => { const c = cls(m[i], pol); return `<div class="day"><div class="d">${[T('d_today', 'Today'), T('d_tom', 'Tomorrow'), T('d_after', 'Day after')][i]} · ${esc(fDate(L[i]))}</div>
-    <div class="v">${m[i] == null ? '–' : Math.round(m[i])} <span class="small mute">µg/m³</span></div><div class="bar" style="background:${col(c)}"></div>
+    <div class="v">${m[i] == null ? '–' : Math.round(m[i])} <span class="small mute">µg/m³</span></div><img class="mini" src="data/maps/mini/city_${key()}_${i + 1}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(pol)} ${esc(CLASSES[c] || '')}: Pune region, ${esc(fDate(L[i]))}" onerror="this.style.display='none'">
     <div class="small"><b>${CLASSES[c] || '–'}</b> · ${poor[i]} ${T('poor_n', 'Poor+')}</div></div>`; }).join('');
   $('#health').innerHTML = `<b>${T('health_lbl', 'Health advice for today (CPCB)')}:</b> ${esc(HEALTH[k] || '')}`;
   $('#mapCaption').textContent = T('map_cap', 'Forecast for today, {date}.', {date: fDate(L[0])});
@@ -70,6 +65,7 @@ function hero() {
 
 /* ---------- map: QGIS image (qgis_site_maps.py) ---------- */
 const key = () => pol === 'PM2.5' ? 'pm25' : 'pm10';
+const slug = n => n.toLowerCase().replace(/[^a-z0-9]/g, '-').replace(/^-+|-+$/g, '');
 function initMap() {}
 function drawMarkers() {
   const img = $('#stMapImg'), F = FC();
@@ -90,7 +86,7 @@ function stationView() {
   $('#stNowBadge').innerHTML = now ? `<span class="badge" style="background:${col(cls(now.value, pol))};color:${txt(cls(now.value, pol))}">${CLASSES[cls(now.value, pol)]}</span>` : '';
   $('#stNowLbl').textContent = now ? T('now_lbl', 'Running 24-hour average, ending {t} IST, {d} (provisional CPCB data)', {t: now.time.slice(11, 16), d: sDate(now.time)}) : T('now_na', 'No live value at the moment.');
   const days = [T('d_today', 'Today'), T('d_tom', 'Tomorrow'), T('d_after', 'Day after')];
-  $('#stFc').innerHTML = s.forecast.map((v, i) => { const k = cls(v, pol); return `<div><span class="small mute">${days[i]}<br>${esc(fDate(F.lead_dates[i]))}</span><b>${v == null ? '–' : Math.round(v)}</b><span class="badge" style="background:${col(k)};color:${txt(k)}">${CLASSES[k] || '–'}</span></div>`; }).join('');
+  $('#stFc').innerHTML = s.forecast.map((v, i) => { const k = cls(v, pol); return `<div><span class="small mute">${days[i]}<br>${esc(fDate(F.lead_dates[i]))}</span><img class="mini" src="data/maps/mini/st_${slug(station)}_${key()}_${i + 1}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(station)}, ${esc(CLASSES[k] || '')}" onerror="this.style.display='none'"><b>${v == null ? '–' : Math.round(v)}</b><span class="badge" style="background:${col(k)};color:${txt(k)}">${CLASSES[k] || '–'}</span></div>`; }).join('');
   const t0 = s.forecast[0], t1 = s.forecast[1];
   $('#stText').textContent = t0 == null ? '' : T('st_text', 'At {st}, {pol} today is forecast at {v} µg/m³ ({c}). Tomorrow: {v1} µg/m³ ({c1}).',
     {st: station, pol, v: Math.round(t0), c: CLASSES[cls(t0, pol)], v1: t1 == null ? '–' : Math.round(t1), c1: CLASSES[cls(t1, pol)] || '–'});
@@ -232,5 +228,5 @@ const openTs = p => {
 $('#tsPM25').onclick = () => openTs('PM2.5');
 $('#tsPM10').onclick = () => openTs('PM10');
 $('#tsSt').onchange = trend;
-load().catch(e => { $('#todayCls').textContent = 'Data not available'; $('#summary').textContent = 'The forecast files could not be loaded (' + e + ').'; });
+load().catch(e => { $('#todayCls').textContent = 'Data not available'; $('#todayVal').textContent = 'The forecast files could not be loaded (' + e + ').'; });
 }
