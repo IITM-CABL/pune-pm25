@@ -1,13 +1,13 @@
 {
  "pollutant": "PM10",
- "issue_date": "2026-12-14",
- "issued_ist": "2026-12-14 07:46",
+ "issue_date": "2026-12-15",
+ "issued_ist": "2026-12-15 07:46",
  "cams": "",
  "weather_run_utc": "",
  "lead_dates": [
-  "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "maps": [
   "maps/pm10_map_D.png",
@@ -20,16 +20,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    171.3,
-    179.3,
-    160.5
+    200.8,
+    182.6,
+    174.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 179.3,
+   "persistence": 204.8,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -37,16 +37,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    167.4,
-    185.9,
-    159.6
+    191.0,
+    174.5,
+    170.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 170.2,
+   "persistence": 185.3,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -54,16 +54,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    176.3,
-    185.7,
-    122.2
+    188.6,
+    142.1,
+    155.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 188.3,
+   "persistence": 194.3,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -71,111 +71,9 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    131.8,
-    147.9,
-    137.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 131.1,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    177.4,
-    191.0,
-    147.4
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 188.3,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    111.4,
-    126.6,
-    89.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 108.5,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    198.7,
-    209.1,
-    180.5
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 210.9,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Panchawati Pashan",
-   "lat": 18.536457,
-   "lon": 73.805454,
-   "forecast": [
-    116.4,
-    128.7,
-    109.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 117.6,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
-   "forecast": [
-    117.7,
-    136.6,
-    120.8
-   ],
-   "method": [
-    "F3s (D-1 filled from D-2)",
-    "F3s (D-1 filled from D-2)",
-    "F3s (D-1 filled from D-2)"
-   ],
-   "persistence": null,
-   "yesterday_source": "missing"
-  },
-  {
-   "name": "Revenue Colony-Shivajinagar",
-   "lat": 18.530085,
-   "lon": 73.849598,
-   "forecast": [
-    137.2,
-    158.5,
-    131.1
+    145.2,
+    140.2,
+    137.8
    ],
    "method": [
     "F3s",
@@ -186,20 +84,122 @@
    "yesterday_source": "live feed (converted, QC)"
   },
   {
-   "name": "Savitribai Phule Pune University",
-   "lat": 18.547056,
-   "lon": 73.826908,
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
    "forecast": [
-    141.5,
-    156.9,
-    136.0
+    188.6,
+    158.2,
+    164.1
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 144.6,
+   "persistence": 185.3,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    124.2,
+    100.0,
+    106.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 114.5,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    184.1,
+    175.3,
+    168.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 180.8,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    104.3,
+    100.3,
+    96.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 96.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    105.5,
+    125.6,
+    117.4
+   ],
+   "method": [
+    "persistence (no D-2)",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 105.5,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Revenue Colony-Shivajinagar",
+   "lat": 18.530085,
+   "lon": 73.849598,
+   "forecast": [
+    146.4,
+    135.3,
+    137.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 134.1,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savitribai Phule Pune University",
+   "lat": 18.547056,
+   "lon": 73.826908,
+   "forecast": [
+    130.2,
+    123.7,
+    118.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 120.6,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -207,16 +207,16 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    169.0,
-    183.5,
-    167.2
+    169.9,
+    167.8,
+    163.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 171.7,
+   "persistence": 159.7,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -224,16 +224,16 @@
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    126.9,
-    147.9,
-    132.2
+    127.6,
+    126.5,
+    124.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 123.6,
+   "persistence": 114.5,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -241,16 +241,16 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    188.1,
-    199.3,
-    174.3
+    142.9,
+    138.5,
+    139.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 201.8,
+   "persistence": 134.1,
    "yesterday_source": "live feed (converted, QC)"
   }
  ],
