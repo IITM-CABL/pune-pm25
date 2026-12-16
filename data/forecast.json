@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-15",
- "issued_ist": "2026-12-15 07:45",
+ "issue_date": "2026-12-16",
+ "issued_ist": "2026-12-16 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-14 12:00:00",
+ "weather_run_utc": "2026-12-15 12:00:00",
  "lead_dates": [
-  "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,16 +19,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    86.4,
-    84.1,
-    79.3
+    103.8,
+    93.8,
+    111.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 80.9,
+   "persistence": 111.5,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -36,16 +36,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    90.1,
-    86.1,
-    87.5
+    105.1,
+    96.8,
+    121.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 81.8,
+   "persistence": 110.9,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -53,16 +53,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    74.1,
-    58.4,
-    65.2
+    67.5,
+    66.4,
+    80.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 69.2,
+   "persistence": 75.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -70,16 +70,16 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    74.0,
-    74.3,
-    70.6
+    92.1,
+    84.1,
+    101.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 68.3,
+   "persistence": 95.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -87,16 +87,16 @@
    "lat": 18.501793,
    "lon": 73.927532,
    "forecast": [
-    101.9,
-    83.0,
-    86.5
+    91.8,
+    82.2,
+    100.2
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 97.2,
+   "persistence": 103.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -104,16 +104,16 @@
    "lat": 18.45445,
    "lon": 73.854155,
    "forecast": [
-    65.1,
-    52.5,
-    56.7
+    56.9,
+    55.2,
+    66.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 60.0,
+   "persistence": 61.9,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -121,16 +121,16 @@
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    69.6,
-    71.5,
-    65.7
+    76.4,
+    71.8,
+    84.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 63.6,
+   "persistence": 75.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -138,33 +138,33 @@
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    43.0,
-    42.4,
-    41.8
+    48.1,
+    46.1,
+    57.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 38.7,
-   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
+   "persistence": 48.2,
+   "yesterday_source": "live feed (QC: kept_check_T4_only)"
   },
   {
    "name": "Park Street Wakad",
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    64.2,
-    71.8,
-    68.1
+    82.7,
+    74.7,
+    95.7
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 64.2,
+   "persistence": 83.3,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -172,16 +172,16 @@
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    73.9,
-    69.6,
-    69.4
+    84.5,
+    73.2,
+    100.1
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 66.9,
+   "persistence": 87.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -189,16 +189,16 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    47.0,
-    46.4,
-    45.0
+    52.1,
+    47.9,
+    60.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 42.2,
+   "persistence": 51.1,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -206,16 +206,16 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    69.0,
-    71.4,
-    69.4
+    83.8,
+    79.6,
+    98.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 61.0,
+   "persistence": 83.0,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -223,16 +223,16 @@
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    60.4,
-    61.4,
-    61.6
+    72.7,
+    69.3,
+    87.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 51.7,
+   "persistence": 72.4,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -240,16 +240,16 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    61.2,
-    61.1,
-    60.6
+    73.1,
+    71.7,
+    84.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 55.3,
+   "persistence": 74.8,
    "yesterday_source": "live feed (QC: accepted)"
   }
  ],
