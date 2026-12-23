@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-22",
- "issued_ist": "2026-12-22 07:45",
+ "issue_date": "2026-12-23",
+ "issued_ist": "2026-12-23 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-21 12:00:00",
+ "weather_run_utc": "2026-12-22 12:00:00",
  "lead_dates": [
-  "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,16 +19,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    108.5,
-    107.0,
-    95.1
+    135.6,
+    117.6,
+    111.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 116.5,
+   "persistence": 140.5,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -36,16 +36,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    129.9,
-    130.7,
-    119.6
+    144.0,
+    108.1,
+    108.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 136.6,
+   "persistence": 145.8,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -53,16 +53,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    92.8,
-    90.2,
-    85.9
+    93.5,
+    89.0,
+    81.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 93.6,
+   "persistence": 93.9,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -70,9 +70,145 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    110.0,
-    110.1,
-    97.4
+    108.8,
+    97.7,
+    90.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 111.2,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    128.5,
+    113.0,
+    102.7
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 134.0,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    65.6,
+    63.1,
+    58.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 65.4,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    97.4,
+    91.1,
+    83.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 97.7,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    78.4,
+    72.2,
+    65.7
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 79.2,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    73.5,
+    61.5,
+    61.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 69.8,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Revenue Colony-Shivajinagar",
+   "lat": 18.530085,
+   "lon": 73.849598,
+   "forecast": [
+    103.0,
+    91.4,
+    83.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 103.9,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Savitribai Phule Pune University",
+   "lat": 18.547056,
+   "lon": 73.826908,
+   "forecast": [
+    72.2,
+    64.4,
+    60.7
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 72.1,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Savta Mali Nagar",
+   "lat": 18.614767,
+   "lon": 73.799516,
+   "forecast": [
+    118.0,
+    104.1,
+    95.0
    ],
    "method": [
     "F3s",
@@ -83,156 +219,20 @@
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    122.9,
-    116.8,
-    106.5
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 131.4,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    77.4,
-    73.1,
-    69.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 76.8,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    97.9,
-    101.0,
-    91.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 105.1,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Panchawati Pashan",
-   "lat": 18.536457,
-   "lon": 73.805454,
-   "forecast": [
-    78.0,
-    81.4,
-    73.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 81.8,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
-   "forecast": [
-    74.7,
-    79.9,
-    71.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 74.5,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Revenue Colony-Shivajinagar",
-   "lat": 18.530085,
-   "lon": 73.849598,
-   "forecast": [
-    97.2,
-    101.3,
-    95.4
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 103.3,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Savitribai Phule Pune University",
-   "lat": 18.547056,
-   "lon": 73.826908,
-   "forecast": [
-    76.9,
-    81.2,
-    73.0
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 80.6,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Savta Mali Nagar",
-   "lat": 18.614767,
-   "lon": 73.799516,
-   "forecast": [
-    87.3,
-    93.2,
-    85.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 87.4,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
    "name": "Thergaon",
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    93.4,
-    96.2,
-    87.5
+    102.4,
+    71.6,
+    79.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 96.9,
+   "persistence": 102.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -240,20 +240,18 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    93.4,
-    95.3,
-    86.5
+    93.2,
+    86.2,
+    74.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 97.2,
+   "persistence": 93.1,
    "yesterday_source": "live feed (QC: accepted)"
   }
  ],
- "flags": [
-  "no PM2.5 data for 20 Dec from the network: filled from 21 Dec"
- ]
+ "flags": []
 }
