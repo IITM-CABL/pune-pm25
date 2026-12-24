@@ -100,7 +100,8 @@ function barChart() {
   const bars = [];
   if (ts && ts.series[station]) {
     const ob = ts.series[station].obs, last = ts.dates.indexOf(ts.last_observed);
-    for (let i = Math.max(0, last - 4); i <= last; i++) bars.push({d: ts.dates[i], v: ob[i], fc: false});
+    const oq = ts.series[station].oaq || [];
+    for (let i = Math.max(0, last - 4); i <= last; i++) bars.push({d: ts.dates[i], v: ob[i], fc: false, oq: !!oq[i]});
   }
   F.lead_dates.forEach((d, i) => bars.push({d, v: s.forecast[i], fc: true}));
   const draw = () => {
@@ -114,12 +115,13 @@ function barChart() {
     bars.forEach((b, i) => {
       const x = pl + i * bw + bw * .18, w = bw * .64, k = cls(b.v, pol);
       if (b.v != null) g += `<rect x="${x}" y="${y(b.v)}" width="${w}" height="${y(0) - y(b.v)}" rx="3" fill="${b.fc ? `url(#h${k})` : col(k)}" stroke="${col(k)}" stroke-width="${b.fc ? 1.5 : 0}"><title>${esc(fDate(b.d))}: ${Math.round(b.v)} µg/m³</title></rect>
-        <text x="${x + w / 2}" y="${y(b.v) - 5}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${Math.round(b.v)}</text>`;
+        <text x="${x + w / 2}" y="${y(b.v) - 5}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${Math.round(b.v)}${b.oq ? '*' : ''}</text>`;
       else g += `<text x="${x + w / 2}" y="${y(0) - 6}" text-anchor="middle" font-size="12" fill="var(--mute)">–</text>`;
       g += `<text x="${x + w / 2}" y="${H - pb + 16}" text-anchor="middle" font-size="11" fill="var(--mute)">${esc(sDate(b.d))}</text>`;
     });
     el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Measured daily means and forecast for ${esc(station)}">${g}</svg>`;
   };
+  const nq = $('#stOq'); if (nq) { const on = bars.some(b => b.oq); nq.hidden = !on; nq.textContent = on ? T('oaq_note', '* Live feed unavailable that day; value from OpenAQ (CPCB hourly data).') : ''; }
   draw(); (el._ro ||= new ResizeObserver(() => el._draw && el._draw())).observe(el); el._draw = draw;
 }
 const stepOf = v => [5, 10, 20, 25, 50, 100, 200].find(s => v / s <= 5) || 500;
@@ -159,13 +161,15 @@ function trend() {
       const v = S[k].slice(a, b + 1); let p = '', on = false;
       v.forEach((q, i) => { if (q == null) { on = false; return; } p += (on ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(q).toFixed(1); on = true; });
       g += `<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`;
-      if (k === 'obs') v.forEach((q, i) => { if (q != null) g += `<circle cx="${x(i)}" cy="${y(q)}" r="3.5" fill="${c}"><title>${esc(sDate(dates[i]))} measured: ${Math.round(q)}</title></circle>`; });
+      if (k === 'obs') v.forEach((q, i) => { if (q != null) { const oq = S.oaq && S.oaq[a + i]; g += `<circle cx="${x(i)}" cy="${y(q)}" r="3.5" fill="${c}"><title>${esc(sDate(dates[i]))} measured: ${Math.round(q)}${oq ? ' *' + T('oaq_tip', ' OpenAQ (CPCB hourly data)') : ''}</title></circle>` + (oq ? `<text x="${x(i)}" y="${y(q) - 7}" text-anchor="middle" font-size="12" fill="var(--ink)">*</text>` : ''); } });
     });
     el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(tsPol)} measured and forecast, ${esc(st)}">${g}</svg>`;
   };
   draw(); (el._ro ||= new ResizeObserver(() => el._draw && el._draw())).observe(el); el._draw = draw;
   $('#tsKey').innerHTML = ser.map(([, lab, c]) => `<span><i style="background:${c}"></i>${esc(lab)}</span>`).join('');
-  $('#tsNote').textContent = T('ts_note', 'Last {n} days of {pol} (µg/m³), city mean or one station. Measured = daily mean of the quality-checked live CPCB feed. Day 1, 2 and 3 forecasts were issued on the day itself, one day before and two days before. The shaded part shows forecasts not yet measured. The axis grows with the highest value.', {n: N, pol: tsPol});
+  const anyOq = S.oaq && S.oaq.slice(a, b + 1).some(Boolean);
+  $('#tsNote').textContent = T('ts_note', 'Last {n} days of {pol} (µg/m³), city mean or one station. Measured = daily mean of the quality-checked live CPCB feed. Day 1, 2 and 3 forecasts were issued on the day itself, one day before and two days before. The shaded part shows forecasts not yet measured. The axis grows with the highest value.', {n: N, pol: tsPol}) +
+    (anyOq ? ' ' + T('oaq_note', '* Live feed unavailable that day; value from OpenAQ (CPCB hourly data).') : '');
 }
 
 /* ---------- performance (item 6) ---------- */

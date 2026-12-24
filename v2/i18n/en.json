@@ -83,5 +83,7 @@
  "today_val2": "City average forecast {v} µg/m³",
  "station": "station",
  "stations": "stations",
- "at": "at"
+ "at": "at",
+ "oaq_note": "* Live feed unavailable that day; value from OpenAQ (CPCB hourly data).",
+ "oaq_tip": " OpenAQ (CPCB hourly data)"
 }
