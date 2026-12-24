@@ -982,7 +982,7 @@
   }
  },
  "notes": {
-  "observed": "QC'd live CPCB feed (data.gov.in), daily means; cleaned CPCB archive not used",
+  "observed": "QC'd live CPCB feed (data.gov.in), daily means; cleaned CPCB archive not used. Days the feed missed are shown from OpenAQ (CPCB hourly, >= 18 h) in the time series only",
   "r2": "R2 = 1 - sum of squared errors / variance of the observations (coefficient of determination)",
   "bias": "forecast minus observed; negative = forecast too low"
  }
