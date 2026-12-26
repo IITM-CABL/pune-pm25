@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-25",
- "issued_ist": "2026-12-25 07:45",
+ "issue_date": "2026-12-26",
+ "issued_ist": "2026-12-26 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-24 12:00:00",
+ "weather_run_utc": "2026-12-25 12:00:00",
  "lead_dates": [
-  "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,16 +19,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    84.8,
-    81.5,
-    90.1
+    80.3,
+    75.8,
+    70.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 111.5,
+   "persistence": 103.9,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -36,111 +36,26 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    91.4,
-    81.2,
-    89.3
+    84.6,
+    82.0,
+    75.2
    ],
    "method": [
-    "F3s",
-    "F3s",
-    "F3s"
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)"
    ],
-   "persistence": 117.7,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": null,
+   "yesterday_source": "missing"
   },
   {
    "name": "Dhankawadi",
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    70.2,
-    65.8,
-    64.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 73.0,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Gavalinagar",
-   "lat": 18.63673,
-   "lon": 73.82487,
-   "forecast": [
-    89.6,
-    86.2,
-    96.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 116.2,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    97.6,
-    82.5,
-    83.7
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 108.9,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    37.0,
-    36.5,
-    36.9
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 36.9,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    88.6,
-    70.9,
-    79.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 98.0,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Panchawati Pashan",
-   "lat": 18.536457,
-   "lon": 73.805454,
-   "forecast": [
-    65.2,
-    55.0,
-    54.2
+    63.3,
+    58.4,
+    60.0
    ],
    "method": [
     "F3s",
@@ -151,20 +66,105 @@
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
    "forecast": [
-    59.3,
-    57.2,
-    62.9
+    68.9,
+    67.6,
+    60.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 70.4,
+   "persistence": 87.4,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    86.8,
+    72.4,
+    69.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 105.4,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    40.2,
+    40.0,
+    41.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 45.2,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    80.3,
+    70.4,
+    71.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 94.5,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    54.1,
+    49.7,
+    47.9
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 61.3,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    46.0,
+    48.5,
+    46.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 51.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -172,33 +172,33 @@
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    101.5,
-    78.7,
-    77.8
+    85.9,
+    72.9,
+    71.6
    ],
    "method": [
-    "F3s",
-    "F3s",
-    "F3s"
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)"
    ],
-   "persistence": 116.2,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": null,
+   "yesterday_source": "missing"
   },
   {
    "name": "Savitribai Phule Pune University",
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    60.7,
-    53.6,
-    55.4
+    55.6,
+    50.8,
+    49.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 68.9,
+   "persistence": 64.8,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -206,16 +206,16 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    79.7,
-    78.4,
-    86.6
+    79.4,
+    78.8,
+    72.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 99.2,
+   "persistence": 96.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -223,16 +223,16 @@
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    68.0,
-    62.2,
-    71.0
+    60.0,
+    61.5,
+    57.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 85.9,
+   "persistence": 73.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -240,16 +240,16 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    77.1,
-    58.0,
-    68.5
+    76.4,
+    76.6,
+    72.9
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 77.1,
+   "persistence": 94.2,
    "yesterday_source": "live feed (QC: accepted)"
   }
  ],
