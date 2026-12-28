@@ -1,13 +1,13 @@
 {
  "pollutant": "PM10",
- "issue_date": "2026-12-27",
- "issued_ist": "2026-12-27 07:46",
+ "issue_date": "2026-12-28",
+ "issued_ist": "2026-12-28 07:46",
  "cams": "",
  "weather_run_utc": "",
  "lead_dates": [
-  "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "maps": [
   "maps/pm10_map_D.png",
@@ -20,230 +20,9 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    183.7,
-    151.4,
-    165.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 233.4,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Bhumkar Nagar",
-   "lat": 18.60577,
-   "lon": 73.749976,
-   "forecast": [
-    269.0,
-    186.7,
-    188.1
-   ],
-   "method": [
-    "persistence (no D-2)",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 269.0,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Dhankawadi",
-   "lat": 18.459883,
-   "lon": 73.852193,
-   "forecast": [
-    138.5,
-    119.6,
-    135.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 171.7,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Gavalinagar",
-   "lat": 18.63673,
-   "lon": 73.82487,
-   "forecast": [
-    160.7,
-    136.1,
-    146.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 203.3,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    139.8,
-    125.1,
-    133.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 177.8,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    94.2,
-    90.3,
-    100.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 105.5,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    185.0,
-    165.3,
-    171.6
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 239.5,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Panchawati Pashan",
-   "lat": 18.536457,
-   "lon": 73.805454,
-   "forecast": [
-    136.3,
-    122.7,
-    111.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 164.2,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
-   "forecast": [
-    115.5,
-    106.6,
-    102.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 126.6,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Revenue Colony-Shivajinagar",
-   "lat": 18.530085,
-   "lon": 73.849598,
-   "forecast": [
-    134.0,
-    126.0,
-    116.0
-   ],
-   "method": [
-    "F3s (no own data: from neighbours)",
-    "F3s (no own data: from neighbours)",
-    "F3s (no own data: from neighbours)"
-   ],
-   "persistence": null,
-   "yesterday_source": "missing"
-  },
-  {
-   "name": "Savitribai Phule Pune University",
-   "lat": 18.547056,
-   "lon": 73.826908,
-   "forecast": [
-    114.3,
-    106.0,
-    98.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 129.6,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Savta Mali Nagar",
-   "lat": 18.614767,
-   "lon": 73.799516,
-   "forecast": [
-    172.8,
-    149.3,
-    154.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 210.9,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Thergaon",
-   "lat": 18.616318,
-   "lon": 73.765797,
-   "forecast": [
-    125.4,
-    113.8,
-    114.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 144.6,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Transport Nagar-Nigdi",
-   "lat": 18.664282,
-   "lon": 73.763966,
-   "forecast": [
-    167.4,
-    137.5,
-    148.7
+    159.4,
+    159.2,
+    155.8
    ],
    "method": [
     "F3s",
@@ -251,6 +30,227 @@
     "F3s"
    ],
    "persistence": 207.9,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Bhumkar Nagar",
+   "lat": 18.60577,
+   "lon": 73.749976,
+   "forecast": [
+    171.8,
+    169.4,
+    174.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 221.4,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Dhankawadi",
+   "lat": 18.459883,
+   "lon": 73.852193,
+   "forecast": [
+    158.4,
+    160.0,
+    163.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 215.4,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
+   "forecast": [
+    138.3,
+    140.1,
+    144.1
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 173.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    164.3,
+    165.4,
+    171.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 219.9,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    96.3,
+    106.2,
+    112.2
+   ],
+   "method": [
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)"
+   ],
+   "persistence": null,
+   "yesterday_source": "missing"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    226.0,
+    221.3,
+    226.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 290.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    152.2,
+    149.5,
+    151.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 195.8,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    125.3,
+    133.8,
+    140.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 149.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Revenue Colony-Shivajinagar",
+   "lat": 18.530085,
+   "lon": 73.849598,
+   "forecast": [
+    241.0,
+    191.7,
+    194.3
+   ],
+   "method": [
+    "persistence (no D-2)",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 241.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savitribai Phule Pune University",
+   "lat": 18.547056,
+   "lon": 73.826908,
+   "forecast": [
+    124.2,
+    128.7,
+    130.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 149.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savta Mali Nagar",
+   "lat": 18.614767,
+   "lon": 73.799516,
+   "forecast": [
+    163.4,
+    164.6,
+    167.9
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 209.4,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Thergaon",
+   "lat": 18.616318,
+   "lon": 73.765797,
+   "forecast": [
+    123.2,
+    132.8,
+    138.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 149.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Transport Nagar-Nigdi",
+   "lat": 18.664282,
+   "lon": 73.763966,
+   "forecast": [
+    156.4,
+    154.4,
+    154.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 203.3,
    "yesterday_source": "live feed (converted, QC)"
   }
  ],
