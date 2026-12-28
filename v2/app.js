@@ -143,7 +143,7 @@ function table() {
 /* ---------- trend chart (item 5) ---------- */
 function trend() {
   const ts = D.ts && D.ts[tsPol]; if (!ts) { $('#tsNote').textContent = T('ts_na', 'Trend data not available.'); return; }
-  const N = tsPol === 'PM2.5' ? 20 : 15, last = ts.dates.indexOf(ts.last_observed), a = Math.max(0, last - N + 1), b = ts.dates.length - 1;
+  const N = 30, last = ts.dates.indexOf(ts.last_observed), a = Math.max(0, last - N + 1), b = ts.dates.length - 1;
   const st = $('#tsSt').value || 'PMR mean', S = ts.series[st]; if (!S) return;
   const dates = ts.dates.slice(a, b + 1), ser = [['obs', T('ts_obs', 'Measured'), 'var(--ink)', 3], ['d1', T('ts_d1', 'Day 1 forecast'), '#0b3d91', 2.4], ['d2', T('ts_d2', 'Day 2 forecast'), '#3b7dd8', 2.4], ['d3', T('ts_d3', 'Day 3 forecast'), '#8fbbe8', 2.4]];
   const vals = ser.flatMap(([k]) => S[k].slice(a, b + 1)).filter(v => v != null);
@@ -183,7 +183,7 @@ function perf() {
   const st = Object.entries(lv.stations).sort((a, b) => a[0].localeCompare(b[0]));
   $('#perfBody').innerHTML = `
     <h3>${T('perf_live', 'Live forecasts, {a} to {b}', {a: sDate(lv.period[0]), b: sDate(lv.period[1])})}</h3>
-    <p class="small mute">${T('perf_live_note', 'Every forecast issued since quality-checked live data began, scored against the quality-checked live CPCB feed. The period is still short, so these numbers will change as data accumulates.')}</p>
+    <p class="small mute">${T('perf_live_note2', 'Last {n} days, scored against the quality-checked live CPCB feed; the window moves forward every day.', {n: lv.window_days || 30})}${lv.reissued && lv.reissued.length ? ' ' + T('perf_reissued', 'Forecasts issued {d} were re-issued on 28 Dec with OpenAQ data (CPCB hourly), because the live feed was down on 19–21 Dec; the forecasts as first issued are kept in the archive.', {d: lv.reissued.map(x => sDate(x)).join(', ')}) : ''}</p>
     <h3 style="font-size:16px;margin-top:14px">${T('perf_pmr', 'Pune region (PMR): mean of all stations')}</h3>
     <div class="scroll"><table>${th(T('n_days', 'Days'))}<tbody>${L.map(k => row(lead(k), lv.pmr_mean[k])).join('')}</tbody></table></div>
     <h3 style="font-size:16px;margin-top:18px">${T('perf_st', 'Each station')} <select id="perfLead" aria-label="Forecast day" style="margin-left:8px">${L.map(k => `<option value="${k}"${String(k) === stLead ? ' selected' : ''}>${lead(k)}</option>`).join('')}</select></h3>
