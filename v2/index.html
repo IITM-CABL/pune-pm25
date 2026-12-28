@@ -139,7 +139,7 @@ header{border-bottom:1px solid var(--line);background:var(--card)}
 
 <section class="band" style="padding-top:0"><div class="wrap">
   <details class="fold" id="perf"><summary data-t="perf_h">How well does the forecast work? Analysis results</summary><div class="body" id="perfBody"></div></details>
-  <details class="fold" id="maps1"><summary data-t="maps_h">1 km forecast maps</summary><div class="body">
+  <details class="fold" id="maps1"><summary data-t="maps_h">1 km × 1 km forecast maps</summary><div class="body">
     <p class="mute" data-t="maps_note">These maps are being improved. Between stations they are less accurate than the station forecasts (typical error about 13 µg/m³ against about 7 µg/m³ at stations for PM2.5).</p>
     <div id="mapImgs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"></div></div></details>
 </div></section>
@@ -155,8 +155,42 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}dt{color:va
     <p class="small mute" style="margin-bottom:0" id="limits"></p></div>
 </div></section>
 
+<section class="band" style="padding-top:0"><div class="wrap">
+  <details class="fold" id="refs"><summary>References: data checks, models and validation</summary><div class="body small">
+    <p class="mute">Published methods and standards that the data checks, forecast models and validation on this site follow.</p>
+    <h3 style="font-size:15px;margin:10px 0 4px">Air-quality classes and data completeness</h3>
+    <ul>
+      <li>CPCB (2014). <i>National Air Quality Index</i>. Control of Urban Pollution Series CUPS/82/2014-15, Central Pollution Control Board, New Delhi. <a href="https://smartnet.niua.org/sites/default/files/resources/Air%20Quality%20Index.pdf" rel="noopener">PDF</a> (class names and breakpoints used for the colours).</li>
+      <li>US EPA. 40 CFR Part 50, Appendix K: a 24-hour average is valid when at least 75% (18) of the hourly values are available. <a href="https://www.law.cornell.edu/cfr/text/40/appendix-K_to_part_50" rel="noopener">Text</a> (the 18-hour rule for daily means).</li>
+    </ul>
+    <h3 style="font-size:15px;margin:10px 0 4px">Data quality checks</h3>
+    <ul>
+      <li>Leys C., Ley C., Klein O., Bernard P., Licata L. (2013). Detecting outliers: do not use standard deviation around the mean, use absolute deviation around the median. <i>Journal of Experimental Social Psychology</i> 49, 764–766. <a href="https://doi.org/10.1016/j.jesp.2013.03.013" rel="noopener">doi:10.1016/j.jesp.2013.03.013</a> (robust median-based outlier test).</li>
+      <li>Wu H. et al. (2018). Probabilistic automatic outlier detection for surface air quality measurements from the China National Environmental Monitoring Network. <i>Advances in Atmospheric Sciences</i> 35, 1522–1532. <a href="https://doi.org/10.1007/s00376-018-8067-9" rel="noopener">doi:10.1007/s00376-018-8067-9</a> (checking a station against its neighbours).</li>
+    </ul>
+    <h3 style="font-size:15px;margin:10px 0 4px">Forecast models and their interpretation</h3>
+    <ul>
+      <li>Ke G. et al. (2017). LightGBM: a highly efficient gradient boosting decision tree. <i>Advances in Neural Information Processing Systems</i> 30. <a href="https://papers.nips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html" rel="noopener">Paper</a></li>
+      <li>Lundberg S.M., Lee S.-I. (2017). A unified approach to interpreting model predictions. <i>Advances in Neural Information Processing Systems</i> 30. <a href="https://papers.nips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html" rel="noopener">Paper</a></li>
+      <li>Lundberg S.M. et al. (2020). From local explanations to global understanding with explainable AI for trees. <i>Nature Machine Intelligence</i> 2, 56–67. <a href="https://doi.org/10.1038/s42256-019-0138-9" rel="noopener">doi:10.1038/s42256-019-0138-9</a></li>
+      <li>Mandal S. et al. (2024). Nationwide estimation of daily ambient PM2.5 from 2008 to 2020 at 1 km² in India using an ensemble approach. <i>PNAS Nexus</i> 3, pgae088. <a href="https://doi.org/10.1093/pnasnexus/pgae088" rel="noopener">doi:10.1093/pnasnexus/pgae088</a></li>
+    </ul>
+    <h3 style="font-size:15px;margin:10px 0 4px">Validation (leave-one-station-out)</h3>
+    <ul>
+      <li>Roberts D.R. et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. <i>Ecography</i> 40, 913–929. <a href="https://doi.org/10.1111/ecog.02881" rel="noopener">doi:10.1111/ecog.02881</a></li>
+      <li>Ploton P. et al. (2020). Spatial validation reveals poor predictive performance of large-scale ecological mapping models. <i>Nature Communications</i> 11, 4540. <a href="https://doi.org/10.1038/s41467-020-18321-y" rel="noopener">doi:10.1038/s41467-020-18321-y</a></li>
+      <li>Meyer H., Pebesma E. (2021). Predicting into unknown space? Estimating the area of applicability of spatial prediction models. <i>Methods in Ecology and Evolution</i> 12, 1620–1633. <a href="https://doi.org/10.1111/2041-210X.13650" rel="noopener">doi:10.1111/2041-210X.13650</a></li>
+    </ul>
+    <h3 style="font-size:15px;margin:10px 0 4px">Input data</h3>
+    <ul>
+      <li>Peuch V.-H. et al. (2022). The Copernicus Atmosphere Monitoring Service: from research to operations. <i>Bulletin of the American Meteorological Society</i> 103, E2650–E2668. <a href="https://doi.org/10.1175/BAMS-D-21-0314.1" rel="noopener">doi:10.1175/BAMS-D-21-0314.1</a> (CAMS aerosol forecasts).</li>
+      <li>ECMWF IFS HRES weather forecasts, accessed through <a href="https://open-meteo.com" rel="noopener">Open-Meteo</a>.</li>
+      <li>CPCB continuous monitoring stations: live data from the <a href="https://www.data.gov.in" rel="noopener">Open Government Data Platform India</a>; gaps filled from <a href="https://openaq.org" rel="noopener">OpenAQ</a>.</li>
+    </ul></div></details>
+</div></section>
+
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap small mute" data-t="footer">Research product of the CII CABL project at the Indian Institute of Tropical Meteorology (IITM), Pune. Not an official CPCB air-quality forecast. Live values are provisional.</div></footer>
 
-<script src="app.js?v=1798092998"></script>
+<script src="app.js?v=1798441306"></script>
 </body>
 </html>

@@ -202,7 +202,7 @@ function perf() {
 /* ---------- maps + data info ---------- */
 function mapImgs() {
   const F = FC(), days = [T('d_today', 'Today'), T('d_tom', 'Tomorrow'), T('d_after', 'Day after')];
-  $('#mapImgs').innerHTML = ['D', 'D1', 'D2'].map((m, i) => `<figure style="margin:0"><img src="data/maps/qgis_${key()}_${m}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(pol)} 1 km forecast map, ${esc(fDate(F.lead_dates[i]))}" style="width:100%;border-radius:10px;border:1px solid var(--line)" loading="lazy"><figcaption class="small mute">${days[i]} · ${esc(fDate(F.lead_dates[i]))}</figcaption></figure>`).join('');
+  $('#mapImgs').innerHTML = ['D', 'D1', 'D2'].map((m, i) => `<figure style="margin:0"><img src="data/maps/qgis_${key()}_${m}.jpg?v=${encodeURIComponent(F.issue_date)}" alt="${esc(pol)} 1 km × 1 km forecast map, ${esc(fDate(F.lead_dates[i]))}" style="width:100%;border-radius:10px;border:1px solid var(--line)" loading="lazy"><figcaption class="small mute">${days[i]} · ${esc(fDate(F.lead_dates[i]))}</figcaption></figure>`).join('');
 }
 function dataInfo() {
   const F = FC(), R = RT();
@@ -215,7 +215,7 @@ function dataInfo() {
     [T('di_live', 'Live data updated'), R ? `${esc(R.updated_ist)} IST` : '–'],
     [T('di_hor', 'Forecast horizon'), T('di_hor_v', 'Today, tomorrow and the day after, as daily means')]];
   $('#dataDl').innerHTML = items.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
-  $('#limits').textContent = T('limits', 'Limits: the forecast reacts late to sudden rises and falls; between stations the 1 km map is less accurate; live values are provisional and may change after CPCB validation; missing values are shown as –, never as zero.');
+  $('#limits').textContent = T('limits', 'Limits: the forecast reacts late to sudden rises and falls; between stations the 1 km × 1 km map is less accurate; live values are provisional and may change after CPCB validation; missing values are shown as –, never as zero.');
 }
 
 /* ---------- events ---------- */
