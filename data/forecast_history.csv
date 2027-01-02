@@ -1892,11 +1892,11 @@ issue_date,lead_day,target_date,station,forecast_pm25,persistence,method
 2027-01-01,1,2027-01-01,Bhumkar Nagar,95.3,101.8,F3s
 2027-01-01,1,2027-01-01,Thergaon,57.7,58.2,F3s
 2027-01-01,1,2027-01-01,Transport Nagar-Nigdi,55.9,57.6,F3s
-2027-01-01,1,2027-01-01,Park Street Wakad,71.5,nan,F3s (no own data: from neighbours)
+2027-01-01,1,2027-01-01,Park Street Wakad,71.5,,F3s (no own data: from neighbours)
 2027-01-01,1,2027-01-01,Panchawati Pashan,38.6,38.7,F3s
 2027-01-01,1,2027-01-01,Savta Mali Nagar,76.7,79.7,F3s
 2027-01-01,1,2027-01-01,Savitribai Phule Pune University,47.8,48.2,F3s
-2027-01-01,1,2027-01-01,Gavalinagar,81.9,nan,F3s (no own data: from neighbours)
+2027-01-01,1,2027-01-01,Gavalinagar,81.9,,F3s (no own data: from neighbours)
 2027-01-01,1,2027-01-01,Dhankawadi,62.4,64.8,F3s
 2027-01-01,1,2027-01-01,Revenue Colony-Shivajinagar,84.6,87.7,F3s
 2027-01-01,1,2027-01-01,Bhosari,89.4,96.0,F3s
@@ -1906,11 +1906,11 @@ issue_date,lead_day,target_date,station,forecast_pm25,persistence,method
 2027-01-01,2,2027-01-02,Bhumkar Nagar,97.4,101.8,F3s
 2027-01-01,2,2027-01-02,Thergaon,60.5,58.2,F3s
 2027-01-01,2,2027-01-02,Transport Nagar-Nigdi,58.0,57.6,F3s
-2027-01-01,2,2027-01-02,Park Street Wakad,74.5,nan,F3s (no own data: from neighbours)
+2027-01-01,2,2027-01-02,Park Street Wakad,74.5,,F3s (no own data: from neighbours)
 2027-01-01,2,2027-01-02,Panchawati Pashan,41.1,38.7,F3s
 2027-01-01,2,2027-01-02,Savta Mali Nagar,82.7,79.7,F3s
 2027-01-01,2,2027-01-02,Savitribai Phule Pune University,50.3,48.2,F3s
-2027-01-01,2,2027-01-02,Gavalinagar,84.3,nan,F3s (no own data: from neighbours)
+2027-01-01,2,2027-01-02,Gavalinagar,84.3,,F3s (no own data: from neighbours)
 2027-01-01,2,2027-01-02,Dhankawadi,65.4,64.8,F3s
 2027-01-01,2,2027-01-02,Revenue Colony-Shivajinagar,91.5,87.7,F3s
 2027-01-01,2,2027-01-02,Bhosari,92.2,96.0,F3s
@@ -1920,14 +1920,56 @@ issue_date,lead_day,target_date,station,forecast_pm25,persistence,method
 2027-01-01,3,2027-01-03,Bhumkar Nagar,106.5,101.8,F3s
 2027-01-01,3,2027-01-03,Thergaon,68.7,58.2,F3s
 2027-01-01,3,2027-01-03,Transport Nagar-Nigdi,61.8,57.6,F3s
-2027-01-01,3,2027-01-03,Park Street Wakad,81.5,nan,F3s (no own data: from neighbours)
+2027-01-01,3,2027-01-03,Park Street Wakad,81.5,,F3s (no own data: from neighbours)
 2027-01-01,3,2027-01-03,Panchawati Pashan,45.5,38.7,F3s
 2027-01-01,3,2027-01-03,Savta Mali Nagar,89.2,79.7,F3s
 2027-01-01,3,2027-01-03,Savitribai Phule Pune University,54.4,48.2,F3s
-2027-01-01,3,2027-01-03,Gavalinagar,88.4,nan,F3s (no own data: from neighbours)
+2027-01-01,3,2027-01-03,Gavalinagar,88.4,,F3s (no own data: from neighbours)
 2027-01-01,3,2027-01-03,Dhankawadi,67.7,64.8,F3s
 2027-01-01,3,2027-01-03,Revenue Colony-Shivajinagar,99.9,87.7,F3s
 2027-01-01,3,2027-01-03,Bhosari,96.9,96.0,F3s
 2027-01-01,3,2027-01-03,Katraj Dairy,62.4,61.3,F3s
 2027-01-01,3,2027-01-03,Hadapsar,92.3,85.6,F3s
 2027-01-01,3,2027-01-03,Mhada Colony,82.6,74.5,F3s
+2027-01-02,1,2027-01-02,Bhumkar Nagar,90.0,94.5,F3s
+2027-01-02,1,2027-01-02,Thergaon,58.6,59.4,F3s
+2027-01-02,1,2027-01-02,Transport Nagar-Nigdi,67.5,70.4,F3s
+2027-01-02,1,2027-01-02,Park Street Wakad,45.8,45.8,persistence (no D-2)
+2027-01-02,1,2027-01-02,Panchawati Pashan,40.2,39.3,F3s
+2027-01-02,1,2027-01-02,Savta Mali Nagar,81.3,83.3,F3s
+2027-01-02,1,2027-01-02,Savitribai Phule Pune University,47.0,45.8,F3s
+2027-01-02,1,2027-01-02,Gavalinagar,76.4,nan,F3s (no own data: from neighbours)
+2027-01-02,1,2027-01-02,Dhankawadi,61.8,63.9,F3s
+2027-01-02,1,2027-01-02,Revenue Colony-Shivajinagar,88.7,89.1,F3s
+2027-01-02,1,2027-01-02,Bhosari,80.6,83.6,F3s
+2027-01-02,1,2027-01-02,Katraj Dairy,47.4,47.6,F3s
+2027-01-02,1,2027-01-02,Hadapsar,97.0,101.3,F3s
+2027-01-02,1,2027-01-02,Mhada Colony,78.5,80.6,F3s
+2027-01-02,2,2027-01-03,Bhumkar Nagar,101.6,94.5,F3s
+2027-01-02,2,2027-01-03,Thergaon,68.5,59.4,F3s
+2027-01-02,2,2027-01-03,Transport Nagar-Nigdi,71.7,70.4,F3s
+2027-01-02,2,2027-01-03,Park Street Wakad,58.4,45.8,F3s
+2027-01-02,2,2027-01-03,Panchawati Pashan,45.3,39.3,F3s
+2027-01-02,2,2027-01-03,Savta Mali Nagar,91.7,83.3,F3s
+2027-01-02,2,2027-01-03,Savitribai Phule Pune University,51.9,45.8,F3s
+2027-01-02,2,2027-01-03,Gavalinagar,83.1,nan,F3s (no own data: from neighbours)
+2027-01-02,2,2027-01-03,Dhankawadi,68.9,63.9,F3s
+2027-01-02,2,2027-01-03,Revenue Colony-Shivajinagar,99.6,89.1,F3s
+2027-01-02,2,2027-01-03,Bhosari,87.0,83.6,F3s
+2027-01-02,2,2027-01-03,Katraj Dairy,52.4,47.6,F3s
+2027-01-02,2,2027-01-03,Hadapsar,104.5,101.3,F3s
+2027-01-02,2,2027-01-03,Mhada Colony,87.1,80.6,F3s
+2027-01-02,3,2027-01-04,Bhumkar Nagar,88.4,94.5,F3s
+2027-01-02,3,2027-01-04,Thergaon,61.4,59.4,F3s
+2027-01-02,3,2027-01-04,Transport Nagar-Nigdi,69.0,70.4,F3s
+2027-01-02,3,2027-01-04,Park Street Wakad,49.4,45.8,F3s
+2027-01-02,3,2027-01-04,Panchawati Pashan,40.5,39.3,F3s
+2027-01-02,3,2027-01-04,Savta Mali Nagar,86.5,83.3,F3s
+2027-01-02,3,2027-01-04,Savitribai Phule Pune University,47.3,45.8,F3s
+2027-01-02,3,2027-01-04,Gavalinagar,77.7,nan,F3s (no own data: from neighbours)
+2027-01-02,3,2027-01-04,Dhankawadi,52.4,63.9,F3s
+2027-01-02,3,2027-01-04,Revenue Colony-Shivajinagar,88.1,89.1,F3s
+2027-01-02,3,2027-01-04,Bhosari,81.2,83.6,F3s
+2027-01-02,3,2027-01-04,Katraj Dairy,41.2,47.6,F3s
+2027-01-02,3,2027-01-04,Hadapsar,98.4,101.3,F3s
+2027-01-02,3,2027-01-04,Mhada Colony,83.1,80.6,F3s
